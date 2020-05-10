@@ -1,0 +1,6 @@
+- 테스트 자동화의 중요성    
+- UI test / End-To-End test    
+- integration test    
+- pytest    
+- 미니터 API unit test    
+- unit test의 중요성     
