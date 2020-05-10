@@ -1,0 +1,7 @@
+- HTTP     
+- HTTP 통신 방식     
+- HTTP 요청 구조     
+- HTTP 응답 구조     
+- 자주 사용되는 HTTP 메소드    
+- 자주 사용되는 HTTP Status Code와 Tex     
+- API 엔드포인트 아키텍처 패턴   
