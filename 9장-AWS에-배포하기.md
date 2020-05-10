@@ -1,0 +1,5 @@
+- AWS     
+- RDS    
+- 미니터 API 배포     
+- load balancer    
+- AWS Resource Clean Up    
